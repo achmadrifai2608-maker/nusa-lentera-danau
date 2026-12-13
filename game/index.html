@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NUSA — Lentera Danau · Game Mancing Perahu Lentera</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a1626; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh;
+         font-family: Georgia, "Times New Roman", serif; }
+  #wrap { width: min(100vw, calc(100vh * 16 / 9)); }
+  canvas { display: block; width: 100%; height: auto; border-radius: 6px;
+           box-shadow: 0 18px 60px rgba(0,0,0,.65); cursor: crosshair; touch-action: none; }
+  #cap { color: #cdbd97; text-align: center; font-size: 14px; padding: 8px 4px 2px; }
+  #cap b { color: #ffe9b0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="cap"><b>NUSA — Lentera Danau</b> · tahan &amp; lepas untuk melempar · sentak saat pelampung tenggelam ·
+  gulung hanya saat ikan beristirahat · <b>1/2/3</b> spot · <b>B</b> toko · <b>P</b> jeda · <b>R</b> hari baru</div>
+</div>
+<script src="src/config.js"></script>
+<script src="src/species.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/fishArt.js"></script>
+<script src="src/scenery.js"></script>
+<script src="src/angler.js"></script>
+<script src="src/casting.js"></script>
+<script src="src/fight.js"></script>
+<script src="src/ledger.js"></script>
+<script src="src/shop.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/input.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
